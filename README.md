@@ -2,7 +2,7 @@
 
 正在找便宜机场推荐或月付机场推荐？这里按单次付款、流量和计费周期比较10家机场，包含年付、一次性流量与大流量套餐。查看 Clash机场推荐 时，先比较套餐，再核对客户端兼容性。
 
-资料：2026年10—11月；实际价格及购买条件以结算页面为准。通过注册链接购买，本项目可能获得佣金。
+资料：2026年10—11月；实际价格及购买条件以结算页面为准。通过推广链接购买，本项目可能获得收益。
 
 ## 西游云套餐
 
@@ -24,7 +24,7 @@
 | [魔戒](docs/brands/mojie.md) | 一次性 | ¥19.9 | 130 GB 总量 | — | 2026-10 | [注册](https://mojie.app/register?aff=fV5N1vwa) |
 | [网际快车](docs/brands/wangjikuache.md) | 一次性 | ¥6.8 | 20 GB 总量 | — | 2026-10 | [注册](https://dxcfpv.xn--66tw07h.com) |
 | [山水云](docs/brands/shanshuiyun.md) | 一次性 | ¥39.9 | 128 GB 总量 | 365天；— | 2026-10 | [注册](https://216.236.63.231/#/register?code=Fj5nMMFK) |
-| [乌龟云](docs/brands/wuguiyun.md) | 月付 | ¥28.8 | 200 GB /月 | — | 2026-11-30 | [注册](https://wuguijiasu.com/#/login?code=rdf0Vi1H) |
+| [乌龟云](docs/brands/wuguiyun.md) | 月付 | ¥28.8 | 200 GB /月 | — | 2026-11-30 | [注册](https://wuguijiasu.com/#/login?code=Ld9SHVnT) |
 | [红杏云](docs/brands/hongxingyun.md) | 月付 | ¥28.8 | 200 GB /月 | — | 2026-11-30 | [注册](https://hxlove21s.cc/web/#/login?code=KA9eyGxh) |
 
 ## 机场套餐筛选工具
