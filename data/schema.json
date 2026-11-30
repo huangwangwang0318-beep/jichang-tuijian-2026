@@ -1,0 +1,136 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "provider",
+      "plan_id",
+      "price_cny",
+      "traffic_amount",
+      "traffic_unit",
+      "billing_cycle",
+      "traffic_reset_rule",
+      "validity_days",
+      "validity_unlimited_claim",
+      "device_limit",
+      "device_unlimited_claim",
+      "observed_date",
+      "source_type",
+      "checkout_verified",
+      "performance_verified",
+      "traffic_reset_price_cny",
+      "details_need_review"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "provider": {
+        "enum": [
+          "西游云",
+          "六六云",
+          "超实惠加速",
+          "星辰VPN",
+          "FlyBit",
+          "魔戒",
+          "网际快车",
+          "山水云",
+          "乌龟云",
+          "红杏云"
+        ]
+      },
+      "plan_id": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "price_cny": {
+        "type": "number",
+        "exclusiveMinimum": 0
+      },
+      "traffic_amount": {
+        "type": "number",
+        "exclusiveMinimum": 0
+      },
+      "traffic_unit": {
+        "enum": [
+          "GB",
+          "GiB"
+        ]
+      },
+      "billing_cycle": {
+        "enum": [
+          "monthly",
+          "quarterly",
+          "semiannual",
+          "annual",
+          "one_time"
+        ]
+      },
+      "traffic_reset_rule": {
+        "enum": [
+          "monthly",
+          "fixed_total",
+          "unknown"
+        ]
+      },
+      "validity_days": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 1
+      },
+      "validity_unlimited_claim": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "device_limit": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 1
+      },
+      "device_unlimited_claim": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "observed_date": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "source_type": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "checkout_verified": {
+        "type": "boolean"
+      },
+      "performance_verified": {
+        "type": "boolean"
+      },
+      "traffic_reset_price_cny": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "minimum": 0
+      },
+      "details_need_review": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      }
+    }
+  }
+}

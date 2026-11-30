@@ -1,0 +1,6 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';import {filter} from '../src/filter.mjs';
+const p=JSON.parse(readFileSync('data/plans.json','utf8'));
+test('actual monthly budget',()=>{const a=filter(p,{budget:10,cycle:'monthly'});assert.equal(a.length,4);assert.ok(a.every(x=>x.price_cny<=10&&x.billing_cycle==='monthly'));const all=filter(p,{budget:10});assert.equal(all.length,5);assert.ok(all.some(x=>x.provider==='网际快车'&&x.billing_cycle==='one_time'));const upgrade=filter(p,{minBudgetExclusive:10,budget:20});assert.equal(upgrade.length,5);assert.ok(upgrade.every(x=>x.price_cny>10&&x.price_cny<=20));assert.ok(upgrade.some(x=>x.provider==='魔戒')); });
+test('no expiry excludes fixed 365-day plans',()=>{const a=filter(p,{cycle:'one_time',noExpiry:true});assert.equal(a.length,10);assert.ok(a.every(x=>x.validity_unlimited_claim===true));});
+test('units cannot silently mix',()=>{assert.throws(()=>filter(p,{minTraffic:500}));assert.ok(filter(p,{minTraffic:500,unit:'GiB'}).every(x=>x.traffic_unit==='GiB'));});
+test('invalid input and zero budget',()=>{assert.throws(()=>filter(p,{budget:NaN}));assert.throws(()=>filter(p,{cycle:'fake'}));assert.equal(filter(p,{budget:0}).length,0);});
