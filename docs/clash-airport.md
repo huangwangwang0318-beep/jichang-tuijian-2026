@@ -24,4 +24,4 @@ Clash机场推荐应以可兼容的配置为前提。先确认客户端版本和
 
 [月付套餐](monthly-airport.md) · [价格对比](airport-price-comparison.md)
 
-[西游云套餐](brands/xiyouyun.md) · [FlyBit套餐](brands/flybit.md) · [超实惠加速套餐](brands/chaoshihui.md) · [返回10家机场总表](../README.md)
+[西游云套餐](brands/xiyouyun.md) · [FlyBit套餐](brands/flybit.md) · [超实惠加速套餐](brands/chaoshihui.md) · [返回15家机场总表](../README.md)

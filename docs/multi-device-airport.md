@@ -49,4 +49,4 @@ FlyBit前三个周期档标示30台设备，512GiB周期档标示50台；其固�
 
 价格以官网结算页为准。
 
-[返回10家机场总表](../README.md) · [继续比较相关方案](monthly-airport.md)
+[返回15家机场总表](../README.md) · [继续比较相关方案](monthly-airport.md)

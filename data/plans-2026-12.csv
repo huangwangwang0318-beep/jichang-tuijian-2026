@@ -1,0 +1,37 @@
+slug,provider,plan_cycle,currency,price,traffic,observed_date
+baoyun,宝云,月付,CNY,4,200G/月,2026-12-16
+baoyun,宝云,月付,CNY,8,500G/月,2026-12-16
+baoyun,宝云,月付,CNY,13,1000G/月,2026-12-16
+baoyun,宝云,年付,CNY,28,100G/月,2026-12-16
+baoyun,宝云,一次性,CNY,26,200G 总量,2026-12-16
+baoyun,宝云,一次性,CNY,36,500G 总量,2026-12-16
+baoyun,宝云,一次性,CNY,56,1000G 总量,2026-12-16
+yeshayun,夜煞云,30 天,CNY,10,138GB,2026-12-16
+yeshayun,夜煞云,30 天,CNY,19.8,288GB,2026-12-16
+yeshayun,夜煞云,30 天,CNY,29.8,520GB,2026-12-16
+yeshayun,夜煞云,年付 Mini,CNY,58,50GB/30天,2026-12-16
+yeshayun,夜煞云,一次性,CNY,106,400GB 总量,2026-12-16
+zhilian,智联网络,标准 30 天,CNY,10,未列明,2026-12-16
+zhilian,智联网络,标准 90 天,CNY,29,未列明,2026-12-16
+zhilian,智联网络,标准 180 天,CNY,56,未列明,2026-12-16
+zhilian,智联网络,标准 365 天,CNY,109,未列明,2026-12-16
+zhilian,智联网络,Plus 30 天,CNY,16,未列明,2026-12-16
+zhilian,智联网络,Plus 90 天,CNY,48,未列明,2026-12-16
+zhilian,智联网络,Plus 180 天,CNY,96,未列明,2026-12-16
+zhilian,智联网络,Plus 365 天,CNY,192,未列明,2026-12-16
+youtu,悠兔,年付,CNY,199,全年共 200G,2026-12-16
+youtu,悠兔,年付,CNY,300,50G/月,2026-12-16
+youtu,悠兔,半年付,CNY,210,150G/月,2026-12-16
+youtu,悠兔,半年付,CNY,320,300G/月,2026-12-16
+youtu,悠兔,季付,CNY,220,500G/月,2026-12-16
+youtu,悠兔,季付,CNY,350,1000G/月,2026-12-16
+youtu,悠兔,团体月付,CNY,366,未列明,2026-12-16
+jms,Just My Socks,洛杉矶 月付,USD,5.88,500GB/月,2026-12-16
+jms,Just My Socks,洛杉矶 月付,USD,9.88,1TB/月,2026-12-16
+jms,Just My Socks,伦敦 月付,USD,6.80,500GB/月,2026-12-16
+jms,Just My Socks,伦敦 月付,USD,11.29,1TB/月,2026-12-16
+jms,Just My Socks,东京 月付,USD,29.99,100GB/月,2026-12-16
+jms,Just My Socks,东京 月付,USD,135.99,500GB/月,2026-12-16
+jms,Just My Socks,香港 Premium 月付,USD,34.99,100GB/月,2026-12-16
+jms,Just My Socks,香港 Premium 月付,USD,149.99,500GB/月,2026-12-16
+jms,Just My Socks,香港 Premium 月付,USD,279.99,1000GB/月,2026-12-16

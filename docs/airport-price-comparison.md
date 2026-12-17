@@ -1,5 +1,7 @@
 # 机场套餐价格对比：统一付款周期与流量口径
 
+**12 月价格补充** · [宝云](brands/baoyun.md) · [夜煞云](brands/yeshayun.md) · [智联网络](brands/zhilian.md) · [悠兔](brands/youtu.md) · [Just My Socks](brands/jms.md) · [36 档套餐明细](../data/plans-2026-12.csv)
+
 比较顺序是单次付款、覆盖周期、流量口径，再看使用量。以下为同品牌不同计费方式的代表档。
 
 ## 套餐对比
@@ -31,4 +33,4 @@ FlyBit 128GiB月付15元与不限时128GiB固定包36元不能直接以2.4个月
 
 价格以官网结算页为准。
 
-[返回10家机场总表](../README.md) · [继续比较相关方案](one-time-traffic.md)
+[返回15家机场总表](../README.md) · [继续比较相关方案](one-time-traffic.md)
