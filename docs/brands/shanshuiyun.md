@@ -25,6 +25,6 @@
 
 先确认结算金额、有效期、流量规则和客户端支持情况；不要向公开渠道提供订阅令牌。
 
-[查看山水云套餐与注册入口](https://216.236.63.231/#/register?code=Fj5nMMFK)
+[查看山水云套餐与注册入口](https://ss1.jghjbj.com/#/register?invite_code=Fj5nMMFK)
 
 [返回全部机场套餐](../../README.md) · [价格比较方法](../airport-price-comparison.md)
