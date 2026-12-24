@@ -37,7 +37,7 @@
 | [FlyBit](docs/brands/flybit.md) | 月付 | ¥15 | 128 GiB /月 | —；30台 | 2026-11-30 | [注册](https://goflybit.com/register?code=bI8axzN2k3) |
 | [魔戒](docs/brands/mojie.md) | 一次性 | ¥19.9 | 130 GB 总量 | — | 2026-10 | [注册](https://mojie.app/register?aff=fV5N1vwa) |
 | [网际快车](docs/brands/wangjikuache.md) | 一次性 | ¥6.8 | 20 GB 总量 | — | 2026-10 | [注册](https://dxcfpv.xn--66tw07h.com) |
-| [山水云](docs/brands/shanshuiyun.md) | 一次性 | ¥39.9 | 128 GB 总量 | 365天；— | 2026-10 | [注册](https://216.236.63.231/#/register?code=Fj5nMMFK) |
+| [山水云](docs/brands/shanshuiyun.md) | 一次性 | ¥39.9 | 128 GB 总量 | 365天；— | 2026-10 | [注册](https://ss1.jghjbj.com/#/register?invite_code=Fj5nMMFK) |
 | [乌龟云](docs/brands/wuguiyun.md) | 月付 | ¥28.8 | 200 GB /月 | — | 2026-11-30 | [注册](https://wuguijiasu.com/#/login?code=Ld9SHVnT) |
 | [红杏云](docs/brands/hongxingyun.md) | 月付 | ¥28.8 | 200 GB /月 | — | 2026-11-30 | [注册](https://hxlove21s.cc/web/#/login?code=KA9eyGxh) |
 
